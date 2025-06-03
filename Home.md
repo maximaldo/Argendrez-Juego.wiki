@@ -1,7 +1,7 @@
 Bienvenido a Argendrez-Juego wiki!
 
-El Argendrez es nuestra forma de reinventar el ajadrez convencioal sumandole un nuevo modo que rompe con el juego clasico
-sumandole distintas codiciones a las partidas haciendolas mas emocionante y entretenidas
+El Argendrez es nuestra forma de reinventar el ajadrez convencional sumandole un nuevo modo que rompe con el juego clasico
+sumandole distintas codiciones a las partidas como nuevas cartas con probabilidad de que se activen haciendo los enfrentamientos mas emocionantes y entretenidos
 
 
 Aqui podras encontrar informacion mas detallada del proyecto https://github.com/maximaldo/Argendrez-Juego/wiki/Propuesta-del-proyecto-%E2%80%90-Argendrez
