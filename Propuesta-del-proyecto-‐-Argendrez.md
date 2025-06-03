@@ -39,6 +39,7 @@ Control de movimientos: Validará que cada pieza se mueva según las reglas. El 
 Comunicación en red: Los movimientos realizados por un jugador se reflejarán en tiempo real en la pantalla del otro.
 Estado del juego: El sistema detectará jaque, jaque mate o empate.
 El diseño será modular y en 2D, permitiendo añadir funciones futuras.
+https://thezugzwangblog.com/wp-content/uploads/2025/03/Colocacion-piezas-de-ajedrez-rey.webp
 
 ## 3. Aportes
 El principal aporte de este proyecto será la incorporación de nuevas reglas, piezas, movimientos y un nuevo modo de juego que no existen en el ajedrez tradicional. Por ejemplo, un peón evolucionado con un patrón de movimiento distinto.
